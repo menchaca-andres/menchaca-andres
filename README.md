@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="Andrés Menchaca — Estudiante de la Universidad Católica Boliviana" src="./assets/hero-light.svg" width="100%">
+  </picture>
+</div>
 
-<!--
-**menchaca-andres/menchaca-andres** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+### Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Soy **Andrés Menchaca**, estudiante de la **Universidad Católica Boliviana**. Me enfoco en diseñar y construir software claro, bien estructurado y cuidado en el detalle, desde interfaces web y móviles hasta servicios backend y bases de datos.
+
+<br>
+
+### Stack tecnológico
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img alt="Stack tecnológico: React, Angular, Swift, Express, Bun, Go, TypeScript, Python, Java y PostgreSQL" src="./assets/stack-light.svg" width="100%">
+  </picture>
+</div>
+
+<br>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img alt="Andrés Menchaca · Universidad Católica Boliviana" src="./assets/footer-light.svg" width="100%">
+  </picture>
+</div>

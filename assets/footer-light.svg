@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" role="img" aria-labelledby="footer-title">
+  <title id="footer-title">Andrés Menchaca · Universidad Católica Boliviana</title>
+  <defs>
+    <linearGradient id="line-left" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D2D2D7" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#D2D2D7" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="line-right" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D2D2D7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#D2D2D7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle fading hairlines -->
+  <line x1="20" y1="24" x2="416" y2="24" stroke="url(#line-left)" stroke-width="1"/>
+  <line x1="484" y1="24" x2="880" y2="24" stroke="url(#line-right)" stroke-width="1"/>
+
+  <!-- Precision minimalist prism emblem -->
+  <g transform="translate(450, 24)" fill="none">
+    <polygon points="0,-12 12,0 0,12 -12,0" stroke="#86868B" stroke-opacity="0.55" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="0,-6 6,0 0,6 -6,0" fill="#0071E3" fill-opacity="0.16" stroke="#0071E3" stroke-width="1.1" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="1.6" fill="#0071E3"/>
+  </g>
+
+  <!-- Minimalist signature -->
+  <text x="450" y="56" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11" font-weight="500" letter-spacing="1.6" fill="#515154">ANDRÉS MENCHACA  ·  UNIVERSIDAD CATÓLICA BOLIVIANA</text>
+</svg>
