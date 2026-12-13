@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 258" width="860" height="258" role="img" aria-labelledby="metrics-title metrics-desc">
+  <title id="metrics-title">Actividad en GitHub — @menchaca-andres</title>
+  <desc id="metrics-desc">Commits: 1287, Pull Requests: 50, Tasa de merge: 98%, Repositorios: 33.</desc>
+  <defs>
+    <clipPath id="storage-bar">
+      <rect x="28" y="186" width="804" height="11" rx="5.5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base macOS Settings surface -->
+  <rect x="0.5" y="0.5" width="859" height="257" rx="18" fill="#F5F5F7" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+
+  <!-- Header row -->
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.1" fill="#1D1D1F">Actividad en GitHub</text>
+  <text x="832" y="34" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#6E6E73">@menchaca-andres · Actualizado 13 dic 2026</text>
+
+  <line x1="28" y1="52" x2="832" y2="52" stroke="rgba(0,0,0,0.07)" stroke-width="1"/>
+
+  <!-- KPI row -->
+  
+    
+    <text x="28" y="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#5E5E63">Commits (12 meses)</text>
+    <text x="28" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#1D1D1F">1.287</text>
+    <text x="28" y="136" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11" font-weight="400" fill="#6E6E73">Contribuciones</text>
+    <line x1="213" y1="74" x2="213" y2="132" stroke="rgba(0,0,0,0.07)" stroke-width="1"/>
+    <text x="229" y="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#5E5E63">Pull Requests</text>
+    <text x="229" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#1D1D1F">50</text>
+    <text x="229" y="136" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11" font-weight="400" fill="#6E6E73">Total histórico</text>
+    <line x1="414" y1="74" x2="414" y2="132" stroke="rgba(0,0,0,0.07)" stroke-width="1"/>
+    <text x="430" y="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#5E5E63">Tasa de merge</text>
+    <text x="430" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#1D1D1F">98%</text>
+    <text x="430" y="136" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11" font-weight="400" fill="#6E6E73">49 de 50 mergeados</text>
+    <line x1="615" y1="74" x2="615" y2="132" stroke="rgba(0,0,0,0.07)" stroke-width="1"/>
+    <text x="631" y="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#5E5E63">Repositorios</text>
+    <text x="631" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.8" fill="#1D1D1F">33</text>
+    <text x="631" y="136" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11" font-weight="400" fill="#6E6E73">Propios (sin forks)</text>
+
+  <line x1="28" y1="154" x2="832" y2="154" stroke="rgba(0,0,0,0.07)" stroke-width="1"/>
+
+  <!-- macOS Storage-style language bar -->
+  <text x="28" y="175" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="12" font-weight="600" fill="#1D1D1F">Lenguajes</text>
+  <text x="832" y="175" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11" font-weight="400" fill="#6E6E73">Distribución por código en repositorios propios</text>
+
+  <rect x="28" y="186" width="804" height="11" rx="5.5" fill="#E5E5EA"/>
+  <g clip-path="url(#storage-bar)">
+      <rect x="28.0" y="186" width="607.3" height="11" fill="#3178C6"/>
+      <rect x="637.3" y="186" width="49.1" height="11" fill="#E34C26"/>
+      <rect x="688.5" y="186" width="30.7" height="11" fill="#563D7C"/>
+      <rect x="721.1" y="186" width="29.4" height="11" fill="#C6538C"/>
+      <rect x="752.5" y="186" width="29.3" height="11" fill="#F1E05A"/>
+      <rect x="783.8" y="186" width="48.2" height="11" fill="#AEAEB2"/>
+  </g>
+
+  <!-- Legend -->
+  
+    <rect x="28.0" y="213" width="8" height="8" rx="2.2" fill="#3178C6"/>
+    <text x="42.0" y="220.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">TypeScript</text>
+    <text x="42.0" y="235" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73">76.5%</text>
+    <rect x="162.0" y="213" width="8" height="8" rx="2.2" fill="#E34C26"/>
+    <text x="176.0" y="220.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">HTML</text>
+    <text x="176.0" y="235" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73">6.2%</text>
+    <rect x="296.0" y="213" width="8" height="8" rx="2.2" fill="#563D7C"/>
+    <text x="310.0" y="220.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">CSS</text>
+    <text x="310.0" y="235" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73">3.9%</text>
+    <rect x="430.0" y="213" width="8" height="8" rx="2.2" fill="#C6538C"/>
+    <text x="444.0" y="220.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">SCSS</text>
+    <text x="444.0" y="235" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73">3.7%</text>
+    <rect x="564.0" y="213" width="8" height="8" rx="2.2" fill="#F1E05A"/>
+    <text x="578.0" y="220.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">JavaScript</text>
+    <text x="578.0" y="235" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73">3.7%</text>
+    <rect x="698.0" y="213" width="8" height="8" rx="2.2" fill="#AEAEB2"/>
+    <text x="712.0" y="220.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#1D1D1F">Otros</text>
+    <text x="712.0" y="235" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="400" fill="#6E6E73">6.1%</text>
+</svg>
