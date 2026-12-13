@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" width="860" height="310" role="img" aria-labelledby="metrics-title metrics-desc">
   <title id="metrics-title">Telemetría de GitHub — @menchaca-andres</title>
-  <desc id="metrics-desc">Commits últimos 12 meses: 1289, Pull Requests: 50, Tasa de merge: 98%, Repositorios: 33, Semanas activas: 25 de 52.</desc>
+  <desc id="metrics-desc">Commits últimos 12 meses: 1227, Pull Requests: 50, Tasa de merge: 98%, Repositorios: 33, Semanas activas: 25 de 52.</desc>
 
   <!-- Crisp hardware instrument frame -->
   <rect x="0.5" y="0.5" width="859" height="309" rx="12" fill="#111214" stroke="#26272B" stroke-width="1"/>
@@ -76,7 +76,7 @@
     <rect x="720.3" y="88.5" width="7.5" height="59.5" rx="2" fill="#E4E4E7" fill-opacity="0.73"/>
     <rect x="735.1" y="97.7" width="7.5" height="50.3" rx="2" fill="#E4E4E7" fill-opacity="0.66"/>
     <rect x="749.8" y="86.7" width="7.5" height="61.3" rx="2" fill="#E4E4E7" fill-opacity="0.75"/>
-    <rect x="764.5" y="99.6" width="7.5" height="48.4" rx="2" fill="#E4E4E7" fill-opacity="0.65"/>
+    <rect x="764.5" y="98.9" width="7.5" height="49.1" rx="2" fill="#E4E4E7" fill-opacity="0.65"/>
     <rect x="779.3" y="144.0" width="7.5" height="4.0" rx="2" fill="#E4E4E7" fill-opacity="0.28"/>
   </g>
 
@@ -103,7 +103,7 @@
 
   <!-- Row 1 Left: Commits & PRs -->
   <text x="28" y="198" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">COMMITS (12M)</text>
-  <text x="28" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#F4F4F5">1.289</text>
+  <text x="28" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#F4F4F5">1.227</text>
 
   <text x="234" y="198" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">PULL REQUESTS</text>
   <text x="234" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#F4F4F5">50</text>
@@ -124,18 +124,18 @@
   
     <text x="462" y="216" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#F4F4F5">TypeScript</text>
     <rect x="564" y="209.5" width="204" height="5" rx="2.5" fill="#1F2024"/>
-    <rect x="564" y="209.5" width="155.5" height="5" rx="2.5" fill="#E4E4E7" fill-opacity="0.95"/>
-    <text x="832" y="216" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#A1A1AA">76.2%</text>
+    <rect x="564" y="209.5" width="152.9" height="5" rx="2.5" fill="#E4E4E7" fill-opacity="0.95"/>
+    <text x="832" y="216" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#A1A1AA">74.9%</text>
     <text x="462" y="239" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#F4F4F5">HTML</text>
     <rect x="564" y="232.5" width="204" height="5" rx="2.5" fill="#1F2024"/>
-    <rect x="564" y="232.5" width="12.6" height="5" rx="2.5" fill="#E4E4E7" fill-opacity="0.62"/>
-    <text x="832" y="239" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#A1A1AA">6.2%</text>
+    <rect x="564" y="232.5" width="12.4" height="5" rx="2.5" fill="#E4E4E7" fill-opacity="0.62"/>
+    <text x="832" y="239" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#A1A1AA">6.1%</text>
     <text x="462" y="262" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#F4F4F5">JavaScript</text>
     <rect x="564" y="255.5" width="204" height="5" rx="2.5" fill="#1F2024"/>
-    <rect x="564" y="255.5" width="8.2" height="5" rx="2.5" fill="#E4E4E7" fill-opacity="0.42"/>
-    <text x="832" y="262" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#A1A1AA">4.0%</text>
+    <rect x="564" y="255.5" width="11.0" height="5" rx="2.5" fill="#E4E4E7" fill-opacity="0.42"/>
+    <text x="832" y="262" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#A1A1AA">5.4%</text>
     <text x="462" y="285" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#F4F4F5">CSS</text>
     <rect x="564" y="278.5" width="204" height="5" rx="2.5" fill="#1F2024"/>
-    <rect x="564" y="278.5" width="7.8" height="5" rx="2.5" fill="#E4E4E7" fill-opacity="0.28"/>
+    <rect x="564" y="278.5" width="7.7" height="5" rx="2.5" fill="#E4E4E7" fill-opacity="0.28"/>
     <text x="832" y="285" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#A1A1AA">3.8%</text>
 </svg>
