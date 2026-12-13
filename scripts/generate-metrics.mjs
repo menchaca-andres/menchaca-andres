@@ -271,10 +271,8 @@ function renderSvg(metrics, mode) {
         otherColor: "#AEAEB2",
       };
 
-  const fontDisplay =
-    "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif";
-  const fontText =
-    "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif";
+  const fontMono =
+    "ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace";
 
   const mergeRateDisplay =
     metrics.totalPRs > 0
@@ -329,9 +327,9 @@ function renderSvg(metrics, mode) {
           : "";
       return `
     ${divider}
-    <text x="${x}" y="86" font-family="${fontText}" font-size="11.5" font-weight="500" fill="${palette.inkSecondary}">${escapeXml(kpi.label)}</text>
-    <text x="${x}" y="118" font-family="${fontDisplay}" font-size="28" font-weight="700" letter-spacing="-0.8" fill="${palette.inkPrimary}">${escapeXml(kpi.value)}</text>
-    <text x="${x}" y="136" font-family="${fontText}" font-size="11" font-weight="400" fill="${palette.inkTertiary}">${escapeXml(kpi.sub)}</text>`;
+    <text x="${x}" y="86" font-family="${fontMono}" font-size="11" font-weight="500" fill="${palette.inkSecondary}">${escapeXml(kpi.label)}</text>
+    <text x="${x}" y="118" font-family="${fontMono}" font-size="26" font-weight="700" letter-spacing="-0.8" fill="${palette.inkPrimary}">${escapeXml(kpi.value)}</text>
+    <text x="${x}" y="136" font-family="${fontMono}" font-size="10.5" font-weight="400" fill="${palette.inkTertiary}">${escapeXml(kpi.sub)}</text>`;
     })
     .join("");
 
@@ -372,13 +370,13 @@ function renderSvg(metrics, mode) {
         const fill = lang.name === "Otros" ? palette.otherColor : lang.color;
         return `
     <rect x="${lx.toFixed(1)}" y="213" width="8" height="8" rx="2.2" fill="${fill}"/>
-    <text x="${(lx + 14).toFixed(1)}" y="220.5" font-family="${fontText}" font-size="11.5" font-weight="600" fill="${palette.inkPrimary}">${escapeXml(lang.name)}</text>
-    <text x="${(lx + 14).toFixed(1)}" y="235" font-family="${fontText}" font-size="10.5" font-weight="400" fill="${palette.inkTertiary}">${escapeXml(lang.labelPct)}</text>`;
+    <text x="${(lx + 14).toFixed(1)}" y="220.5" font-family="${fontMono}" font-size="11" font-weight="600" fill="${palette.inkPrimary}">${escapeXml(lang.name)}</text>
+    <text x="${(lx + 14).toFixed(1)}" y="235" font-family="${fontMono}" font-size="10" font-weight="400" fill="${palette.inkTertiary}">${escapeXml(lang.labelPct)}</text>`;
       })
       .join("");
   } else {
     legendMarkup = `
-    <text x="${barX}" y="222" font-family="${fontText}" font-size="11.5" fill="${palette.inkTertiary}">Sin repositorios públicos con código detectado aún.</text>`;
+    <text x="${barX}" y="222" font-family="${fontMono}" font-size="11" fill="${palette.inkTertiary}">Sin repositorios públicos con código detectado aún.</text>`;
   }
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 258" width="860" height="258" role="img" aria-labelledby="metrics-title metrics-desc">
@@ -394,8 +392,8 @@ function renderSvg(metrics, mode) {
   <rect x="0.5" y="0.5" width="859" height="257" rx="18" fill="${palette.bg}" stroke="${palette.border}" stroke-width="1"/>
 
   <!-- Header row -->
-  <text x="28" y="34" font-family="${fontText}" font-size="13" font-weight="600" letter-spacing="-0.1" fill="${palette.inkPrimary}">Actividad en GitHub</text>
-  <text x="832" y="34" text-anchor="end" font-family="${fontText}" font-size="11.5" font-weight="400" fill="${palette.inkTertiary}">@${escapeXml(metrics.username)} · Actualizado ${escapeXml(formatDateEs(metrics.updatedAt))}</text>
+  <text x="28" y="34" font-family="${fontMono}" font-size="12.5" font-weight="600" letter-spacing="-0.2" fill="${palette.inkPrimary}">Actividad en GitHub</text>
+  <text x="832" y="34" text-anchor="end" font-family="${fontMono}" font-size="11" font-weight="400" fill="${palette.inkTertiary}">Actualizado ${escapeXml(formatDateEs(metrics.updatedAt))}</text>
 
   <line x1="28" y1="52" x2="832" y2="52" stroke="${palette.divider}" stroke-width="1"/>
 
@@ -405,8 +403,8 @@ function renderSvg(metrics, mode) {
   <line x1="28" y1="154" x2="832" y2="154" stroke="${palette.divider}" stroke-width="1"/>
 
   <!-- macOS Storage-style language bar -->
-  <text x="28" y="175" font-family="${fontText}" font-size="12" font-weight="600" fill="${palette.inkPrimary}">Lenguajes</text>
-  <text x="832" y="175" text-anchor="end" font-family="${fontText}" font-size="11" font-weight="400" fill="${palette.inkTertiary}">Distribución por código en repositorios propios</text>
+  <text x="28" y="175" font-family="${fontMono}" font-size="11.5" font-weight="600" fill="${palette.inkPrimary}">Lenguajes</text>
+  <text x="832" y="175" text-anchor="end" font-family="${fontMono}" font-size="10.5" font-weight="400" fill="${palette.inkTertiary}">Distribución en repositorios propios</text>
 
   <rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="5.5" fill="${palette.trackBg}"/>
   <g clip-path="url(#storage-bar)">
