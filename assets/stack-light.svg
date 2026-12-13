@@ -1,200 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 396" width="900" height="396" role="img" aria-labelledby="stack-title stack-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-labelledby="stack-title stack-desc">
   <title id="stack-title">Stack Tecnológico — Andrés Menchaca</title>
-  <desc id="stack-desc">Grilla Bento estilo Apple con el stack tecnológico: React, Angular, Swift, Express, Bun, Go, TypeScript, Python, Java y PostgreSQL.</desc>
+  <desc id="stack-desc">React, Angular, Swift, Express, Bun, Go, TypeScript, Python, Java y PostgreSQL.</desc>
   <defs>
-    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FBFBFD"/>
-      <stop offset="100%" stop-color="#F5F5F7"/>
+    <linearGradient id="tile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F5F7"/>
+      <stop offset="100%" stop-color="#EFEFF2"/>
     </linearGradient>
 
-    <radialGradient id="glow-blue" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0071E3" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0071E3" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#DCDCE2" stop-opacity="0.65"/>
+    </linearGradient>
 
-    <radialGradient id="glow-indigo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="metal-soft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#D2D2D8" stop-opacity="0.35"/>
+    </linearGradient>
 
-    <radialGradient id="glow-teal" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#32ADE6" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#32ADE6" stop-opacity="0"/>
-    </radialGradient>
-
-    <clipPath id="clip-c1"><rect x="1" y="1" width="441" height="188" rx="22"/></clipPath>
-    <clipPath id="clip-c2"><rect x="458" y="1" width="441" height="188" rx="22"/></clipPath>
-    <clipPath id="clip-c3"><rect x="1" y="207" width="538" height="188" rx="22"/></clipPath>
-    <clipPath id="clip-c4"><rect x="555" y="207" width="344" height="188" rx="22"/></clipPath>
+    <clipPath id="c1"><rect x="0" y="0" width="442" height="182" rx="28"/></clipPath>
+    <clipPath id="c2"><rect x="458" y="0" width="442" height="182" rx="28"/></clipPath>
+    <clipPath id="c3"><rect x="0" y="198" width="564" height="182" rx="28"/></clipPath>
+    <clipPath id="c4"><rect x="580" y="198" width="320" height="182" rx="28"/></clipPath>
   </defs>
 
-  <!-- ==================== CARD 1: FRONTEND & MOBILE ==================== -->
-  <g clip-path="url(#clip-c1)">
-    <rect x="1" y="1" width="441" height="188" rx="22" fill="url(#card-bg)"/>
-    <circle cx="400" cy="36" r="130" fill="url(#glow-blue)"/>
+  <!-- TILE 1: FRONTEND & MOBILE -->
+  <g clip-path="url(#c1)">
+    <rect x="0" y="0" width="442" height="182" rx="28" fill="url(#tile)"/>
 
-    <!-- Minimalist geometric corner art (overlapping glass frames) -->
-    <g transform="translate(378, 52)" fill="none">
-      <circle cx="0" cy="0" r="56" stroke="#86868B" stroke-opacity="0.14" stroke-width="1"/>
-      <rect x="-26" y="-26" width="38" height="38" rx="10" stroke="#0071E3" stroke-opacity="0.24" stroke-width="1.2"/>
-      <rect x="-10" y="-10" width="38" height="38" rx="10" fill="#FFFFFF" fill-opacity="0.55" stroke="#86868B" stroke-opacity="0.22" stroke-width="1.2"/>
-    </g>
+    <!-- Minimal monochrome layered display frames (bottom-right) -->
+    <rect x="336" y="116" width="128" height="88" rx="18" fill="url(#metal-soft)" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1"/>
+    <rect x="366" y="138" width="96" height="68" rx="14" fill="url(#metal)" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1"/>
 
-    <!-- Icon badge -->
-    <rect x="28" y="26" width="36" height="36" rx="10" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <g transform="translate(36, 34)" fill="none" stroke="#0071E3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="2" y="3" width="16" height="11" rx="2.5"/>
-      <line x1="6" y1="17" x2="14" y2="17"/>
-    </g>
+    <text x="36" y="46" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.1" fill="#5E5E63">Frontend &amp; Mobile</text>
 
-    <!-- Card heading -->
-    <text x="76" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.15" fill="#515154">INTERFACES &amp; APPS</text>
-    <text x="76" y="59" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="17.5" font-weight="600" letter-spacing="-0.3" fill="#1D1D1F">Frontend &amp; Mobile</text>
-
-    <!-- Pills -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="13" font-weight="500" fill="#1D1D1F">
-      <rect x="28" y="98" width="94" height="34" rx="17" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-      <circle cx="44" cy="115" r="3.8" fill="#0096C7"/>
-      <text x="56" y="119.5">React</text>
-
-      <rect x="132" y="98" width="108" height="34" rx="17" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-      <circle cx="148" cy="115" r="3.8" fill="#DD0031"/>
-      <text x="160" y="119.5">Angular</text>
-
-      <rect x="250" y="98" width="90" height="34" rx="17" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-      <circle cx="266" cy="115" r="3.8" fill="#F05138"/>
-      <text x="278" y="119.5">Swift</text>
-    </g>
-
-    <!-- Caption -->
-    <text x="28" y="164" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#515154">Interfaces web modernas y ecosistema Apple.</text>
+    <text x="36" y="106" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.7" fill="#1D1D1F">
+      <tspan>React</tspan><tspan fill="#AEAEB2" dx="10">·</tspan><tspan dx="10">Angular</tspan><tspan fill="#AEAEB2" dx="10">·</tspan><tspan dx="10">Swift</tspan>
+    </text>
   </g>
-  <rect x="1" y="1" width="441" height="188" rx="22" fill="none" stroke="#D2D2D7" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="441" height="181" rx="28" fill="none" stroke="#000000" stroke-opacity="0.05" stroke-width="1"/>
 
-  <!-- ==================== CARD 2: BACKEND & RUNTIME ==================== -->
-  <g clip-path="url(#clip-c2)">
-    <rect x="458" y="1" width="441" height="188" rx="22" fill="url(#card-bg)"/>
-    <circle cx="856" cy="36" r="130" fill="url(#glow-indigo)"/>
+  <!-- TILE 2: BACKEND & RUNTIME -->
+  <g clip-path="url(#c2)">
+    <rect x="458" y="0" width="442" height="182" rx="28" fill="url(#tile)"/>
 
-    <!-- Minimalist geometric corner art (orbital nodes) -->
-    <g transform="translate(835, 52)" fill="none">
-      <circle cx="0" cy="0" r="52" stroke="#86868B" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 5"/>
-      <circle cx="0" cy="0" r="28" stroke="#5E5CE6" stroke-opacity="0.26" stroke-width="1.2"/>
-      <line x1="-40" y1="0" x2="40" y2="0" stroke="#86868B" stroke-opacity="0.16" stroke-width="1"/>
-      <circle cx="-28" cy="0" r="3" fill="#5E5CE6" fill-opacity="0.65"/>
-      <circle cx="28" cy="0" r="3" fill="#0071E3" fill-opacity="0.65"/>
-    </g>
+    <!-- Minimal monochrome architectural bars (bottom-right) -->
+    <rect x="786" y="128" width="132" height="12" rx="6" fill="url(#metal)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1"/>
+    <rect x="812" y="148" width="106" height="12" rx="6" fill="url(#metal-soft)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1"/>
+    <rect x="838" y="168" width="80" height="12" rx="6" fill="url(#metal-soft)" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1"/>
 
-    <!-- Icon badge -->
-    <rect x="486" y="26" width="36" height="36" rx="10" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <g transform="translate(494, 34)" fill="none" stroke="#5E5CE6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="2" y="3" width="16" height="5.5" rx="1.8"/>
-      <rect x="2" y="11.5" width="16" height="5.5" rx="1.8"/>
-      <circle cx="5.5" cy="5.75" r="0.8" fill="#5E5CE6"/>
-      <circle cx="5.5" cy="14.25" r="0.8" fill="#5E5CE6"/>
-    </g>
+    <text x="494" y="46" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.1" fill="#5E5E63">Backend &amp; Runtime</text>
 
-    <!-- Card heading -->
-    <text x="534" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.15" fill="#515154">SERVIDORES &amp; APIS</text>
-    <text x="534" y="59" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="17.5" font-weight="600" letter-spacing="-0.3" fill="#1D1D1F">Backend &amp; Runtime</text>
-
-    <!-- Pills -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="13" font-weight="500" fill="#1D1D1F">
-      <rect x="486" y="98" width="108" height="34" rx="17" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-      <circle cx="502" cy="115" r="3.8" fill="#3A3A3C"/>
-      <text x="514" y="119.5">Express</text>
-
-      <rect x="604" y="98" width="76" height="34" rx="17" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-      <circle cx="620" cy="115" r="3.8" fill="#D97706"/>
-      <text x="632" y="119.5">Bun</text>
-
-      <rect x="690" y="98" width="68" height="34" rx="17" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-      <circle cx="706" cy="115" r="3.8" fill="#00ADD8"/>
-      <text x="718" y="119.5">Go</text>
-    </g>
-
-    <!-- Caption -->
-    <text x="486" y="164" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#515154">APIs limpias, runtimes veloces y servicios concurrentes.</text>
+    <text x="494" y="106" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.7" fill="#1D1D1F">
+      <tspan>Express</tspan><tspan fill="#AEAEB2" dx="10">·</tspan><tspan dx="10">Bun</tspan><tspan fill="#AEAEB2" dx="10">·</tspan><tspan dx="10">Go</tspan>
+    </text>
   </g>
-  <rect x="458" y="1" width="441" height="188" rx="22" fill="none" stroke="#D2D2D7" stroke-width="1"/>
+  <rect x="458.5" y="0.5" width="441" height="181" rx="28" fill="none" stroke="#000000" stroke-opacity="0.05" stroke-width="1"/>
 
-  <!-- ==================== CARD 3: LENGUAJES ==================== -->
-  <g clip-path="url(#clip-c3)">
-    <rect x="1" y="207" width="538" height="188" rx="22" fill="url(#card-bg)"/>
-    <circle cx="494" cy="242" r="135" fill="url(#glow-teal)"/>
+  <!-- TILE 3: LENGUAJES -->
+  <g clip-path="url(#c3)">
+    <rect x="0" y="198" width="564" height="182" rx="28" fill="url(#tile)"/>
 
-    <!-- Minimalist geometric corner art (nested diamond prism) -->
-    <g transform="translate(474, 260)" fill="none">
-      <polygon points="0,-40 40,0 0,40 -40,0" stroke="#86868B" stroke-opacity="0.16" stroke-width="1"/>
-      <polygon points="0,-24 24,0 0,24 -24,0" stroke="#0071E3" stroke-opacity="0.28" stroke-width="1.2"/>
-      <polygon points="0,-10 10,0 0,10 -10,0" fill="#0071E3" fill-opacity="0.12" stroke="#0071E3" stroke-opacity="0.45" stroke-width="1"/>
-    </g>
+    <!-- Minimal monochrome concentric corner arcs (bottom-right) -->
+    <circle cx="564" cy="380" r="118" fill="url(#metal-soft)" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1"/>
+    <circle cx="564" cy="380" r="76" fill="url(#metal)" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1"/>
+    <circle cx="564" cy="380" r="38" fill="#F5F5F7" stroke="#D2D2D7" stroke-opacity="0.6" stroke-width="1"/>
 
-    <!-- Icon badge -->
-    <rect x="28" y="232" width="36" height="36" rx="10" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <g transform="translate(36, 240)" fill="none" stroke="#0071E3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="6.5 5 2 10 6.5 15"/>
-      <polyline points="13.5 5 18 10 13.5 15"/>
-      <line x1="11.2" y1="3.8" x2="8.8" y2="16.2"/>
-    </g>
+    <text x="36" y="244" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.1" fill="#5E5E63">Lenguajes</text>
 
-    <!-- Card heading -->
-    <text x="76" y="246" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.15" fill="#515154">FUNDAMENTOS</text>
-    <text x="76" y="265" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="17.5" font-weight="600" letter-spacing="-0.3" fill="#1D1D1F">Lenguajes principales</text>
-
-    <!-- Pills -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="13" font-weight="500" fill="#1D1D1F">
-      <rect x="28" y="304" width="126" height="34" rx="17" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-      <circle cx="44" cy="321" r="3.8" fill="#3178C6"/>
-      <text x="56" y="325.5">TypeScript</text>
-
-      <rect x="164" y="304" width="102" height="34" rx="17" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-      <circle cx="180" cy="321" r="3.8" fill="#3776AB"/>
-      <text x="192" y="325.5">Python</text>
-
-      <rect x="276" y="304" width="82" height="34" rx="17" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-      <circle cx="292" cy="321" r="3.8" fill="#EA580C"/>
-      <text x="304" y="325.5">Java</text>
-    </g>
-
-    <!-- Caption -->
-    <text x="28" y="370" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#515154">Tipado estático, scripting y programación orientada a objetos.</text>
+    <text x="36" y="304" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.7" fill="#1D1D1F">
+      <tspan>TypeScript</tspan><tspan fill="#AEAEB2" dx="10">·</tspan><tspan dx="10">Python</tspan><tspan fill="#AEAEB2" dx="10">·</tspan><tspan dx="10">Java</tspan>
+    </text>
   </g>
-  <rect x="1" y="207" width="538" height="188" rx="22" fill="none" stroke="#D2D2D7" stroke-width="1"/>
+  <rect x="0.5" y="198.5" width="563" height="181" rx="28" fill="none" stroke="#000000" stroke-opacity="0.05" stroke-width="1"/>
 
-  <!-- ==================== CARD 4: BASE DE DATOS ==================== -->
-  <g clip-path="url(#clip-c4)">
-    <rect x="555" y="207" width="344" height="188" rx="22" fill="url(#card-bg)"/>
-    <circle cx="860" cy="242" r="120" fill="url(#glow-blue)"/>
+  <!-- TILE 4: BASE DE DATOS -->
+  <g clip-path="url(#c4)">
+    <rect x="580" y="198" width="320" height="182" rx="28" fill="url(#tile)"/>
 
-    <!-- Minimalist geometric corner art (stacked data ellipses) -->
-    <g transform="translate(842, 260)" fill="none">
-      <ellipse cx="0" cy="-14" rx="34" ry="12" stroke="#0071E3" stroke-opacity="0.28" stroke-width="1.2"/>
-      <ellipse cx="0" cy="0" rx="34" ry="12" stroke="#86868B" stroke-opacity="0.20" stroke-width="1"/>
-      <ellipse cx="0" cy="14" rx="34" ry="12" stroke="#86868B" stroke-opacity="0.14" stroke-width="1"/>
-    </g>
+    <!-- Minimal monochrome stacked discs (bottom-right) -->
+    <ellipse cx="862" cy="368" rx="68" ry="22" fill="url(#metal-soft)" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1"/>
+    <ellipse cx="862" cy="348" rx="68" ry="22" fill="url(#metal)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1"/>
+    <ellipse cx="862" cy="328" rx="68" ry="22" fill="#FFFFFF" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1"/>
 
-    <!-- Icon badge -->
-    <rect x="583" y="232" width="36" height="36" rx="10" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <g transform="translate(591, 240)" fill="none" stroke="#0071E3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <ellipse cx="10" cy="4.5" rx="6.5" ry="2.5"/>
-      <path d="M3.5 4.5v11c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5v-11"/>
-      <path d="M3.5 10c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5"/>
-    </g>
+    <text x="616" y="244" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.1" fill="#5E5E63">Base de Datos</text>
 
-    <!-- Card heading -->
-    <text x="631" y="246" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.15" fill="#515154">PERSISTENCIA</text>
-    <text x="631" y="265" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="17.5" font-weight="600" letter-spacing="-0.3" fill="#1D1D1F">Base de Datos</text>
-
-    <!-- Pill -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="13" font-weight="500" fill="#1D1D1F">
-      <rect x="583" y="304" width="136" height="34" rx="17" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-      <circle cx="599" cy="321" r="3.8" fill="#336791"/>
-      <text x="611" y="325.5">PostgreSQL</text>
-    </g>
-
-    <!-- Caption -->
-    <text x="583" y="370" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#515154">Modelado relacional e integridad.</text>
+    <text x="616" y="304" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.8" fill="#1D1D1F">PostgreSQL</text>
   </g>
-  <rect x="555" y="207" width="344" height="188" rx="22" fill="none" stroke="#D2D2D7" stroke-width="1"/>
+  <rect x="580.5" y="198.5" width="319" height="181" rx="28" fill="none" stroke="#000000" stroke-opacity="0.05" stroke-width="1"/>
 </svg>

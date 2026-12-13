@@ -1,132 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">Andrés Menchaca — Perfil de GitHub</title>
-  <desc id="hero-desc">Andrés Menchaca, estudiante de la Universidad Católica Boliviana. Diseño minimalista estilo Apple en modo oscuro.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Andrés Menchaca</title>
+  <desc id="hero-desc">Andrés Menchaca, estudiante de la Universidad Católica Boliviana.</desc>
   <defs>
     <clipPath id="hero-clip">
-      <rect x="1" y="1" width="898" height="318" rx="24"/>
+      <rect x="0" y="0" width="900" height="340" rx="28"/>
     </clipPath>
 
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141416"/>
-      <stop offset="55%" stop-color="#1C1C1E"/>
-      <stop offset="100%" stop-color="#12141A"/>
+    <!-- Pure Apple Space Black obsidian surface -->
+    <linearGradient id="surface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1A1C"/>
+      <stop offset="100%" stop-color="#111113"/>
     </linearGradient>
 
-    <radialGradient id="orb-blue" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#2997FF" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#2997FF" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#2997FF" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="orb-indigo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#5E5CE6" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#64D2FF" stop-opacity="0.14"/>
-      <stop offset="60%" stop-color="#64D2FF" stop-opacity="0.03"/>
-      <stop offset="100%" stop-color="#64D2FF" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="name-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#D1D1D6"/>
+    <!-- Studio-lit Space Black / Titanium sculptural discs -->
+    <linearGradient id="ring-outer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2C2C2E" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#1C1C1E" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="0.6"/>
     </linearGradient>
 
-    <linearGradient id="glass-card" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    <linearGradient id="ring-mid" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#343438" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#222224" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#161618" stop-opacity="0.85"/>
     </linearGradient>
 
-    <linearGradient id="glass-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#2997FF" stop-opacity="0.45"/>
+    <linearGradient id="ring-inner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A3A3E" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1E1E20" stop-opacity="0.9"/>
     </linearGradient>
 
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="orbit-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2997FF" stop-opacity="0.50"/>
-      <stop offset="50%" stop-color="#5E5CE6" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    <linearGradient id="ring-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
     </linearGradient>
   </defs>
 
   <g clip-path="url(#hero-clip)">
-    <!-- Base surface -->
-    <rect x="0" y="0" width="900" height="320" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="900" height="340" fill="url(#surface)"/>
 
-    <!-- Ambient Apple-style aurora lighting -->
-    <circle cx="725" cy="76" r="245" fill="url(#orb-blue)"/>
-    <circle cx="785" cy="264" r="215" fill="url(#orb-indigo)"/>
-    <circle cx="600" cy="186" r="185" fill="url(#orb-cyan)"/>
-
-    <!-- Subtle top specular highlight -->
-    <line x1="24" y1="2" x2="876" y2="2" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-
-    <!-- Minimalist geometric sculpture (right side) -->
-    <g transform="translate(718, 160)">
-      <!-- Hairline reference crosshairs -->
-      <line x1="-132" y1="0" x2="132" y2="0" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
-      <line x1="0" y1="-132" x2="0" y2="132" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
-
-      <!-- Outer precision ring -->
-      <circle cx="0" cy="0" r="112" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 6"/>
-      <circle cx="0" cy="0" r="82" fill="none" stroke="url(#orbit-stroke)" stroke-width="1"/>
-
-      <!-- Orbital ellipses -->
-      <ellipse cx="0" cy="0" rx="116" ry="42" fill="none" stroke="url(#orbit-stroke)" stroke-width="1.2" transform="rotate(-28)"/>
-      <ellipse cx="0" cy="0" rx="116" ry="42" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" transform="rotate(28)"/>
-
-      <!-- Central floating glass squircle -->
-      <rect x="-46" y="-46" width="92" height="92" rx="24" fill="url(#glass-card)" stroke="url(#glass-stroke)" stroke-width="1.2"/>
-
-      <!-- Inner architectural prism geometry -->
-      <polygon points="0,-24 22,0 0,24 -22,0" fill="none" stroke="#F5F5F7" stroke-opacity="0.78" stroke-width="1.4" stroke-linejoin="round"/>
-      <polygon points="0,-12 11,0 0,12 -11,0" fill="#2997FF" fill-opacity="0.22" stroke="#64D2FF" stroke-width="1.2" stroke-linejoin="round"/>
-      <circle cx="0" cy="0" r="2.6" fill="#64D2FF"/>
-
-      <!-- Precision orbital nodes -->
-      <circle cx="-82" cy="44" r="4" fill="#1C1C1E" stroke="#2997FF" stroke-width="1.8"/>
-      <circle cx="88" cy="-47" r="3.5" fill="#7D7AFF"/>
-      <circle cx="58" cy="60" r="3" fill="#1C1C1E" stroke="#AEAEB2" stroke-width="1.3"/>
-      <circle cx="-60" cy="-58" r="2.5" fill="#64D2FF"/>
+    <!-- Minimalist industrial concentric geometry (Space Black titanium study) -->
+    <g transform="translate(815, 170)">
+      <circle cx="0" cy="0" r="242" fill="url(#ring-outer)" stroke="url(#ring-stroke)" stroke-width="1"/>
+      <circle cx="0" cy="0" r="172" fill="url(#ring-mid)" stroke="url(#ring-stroke)" stroke-width="1"/>
+      <circle cx="0" cy="0" r="106" fill="url(#ring-inner)" stroke="url(#ring-stroke)" stroke-width="1"/>
+      <circle cx="0" cy="0" r="46" fill="#161618" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
     </g>
 
-    <!-- Left typography block -->
-    <!-- Eyebrow badge -->
-    <rect x="56" y="54" width="260" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-    <circle cx="73" cy="68" r="3.5" fill="#2997FF"/>
-    <text x="86" y="72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.15" fill="#AEAEB2">ANDRÉS MENCHACA · BOLIVIA</text>
+    <!-- Editorial typography -->
+    <text x="64" y="78" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="14" font-weight="500" letter-spacing="-0.1" fill="#A1A1A6">Universidad Católica Boliviana</text>
 
-    <!-- Main headline -->
-    <text x="56" y="148" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6" fill="url(#name-grad)">Andrés Menchaca</text>
+    <text x="64" y="150" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="54" font-weight="700" letter-spacing="-2.1" fill="#F5F5F7">Andrés Menchaca</text>
 
-    <!-- Bio subtitle -->
-    <text x="56" y="188" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="18.5" font-weight="500" letter-spacing="-0.25" fill="#E5E5EA">Estudiante de la Universidad Católica Boliviana</text>
+    <text x="64" y="204" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.45" fill="#F5F5F7">Software pensado con precisión.</text>
+    <text x="64" y="234" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.45" fill="#86868B">Simple por fuera, sólido por dentro.</text>
 
-    <!-- Supporting line -->
-    <text x="56" y="216" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="14" font-weight="400" fill="#A1A1A6">Diseño limpio, arquitectura sólida y software moderno.</text>
-
-    <!-- Subtle divider -->
-    <line x1="56" y1="246" x2="500" y2="246" stroke="url(#accent-line)" stroke-width="1"/>
-
-    <!-- Minimal metadata footer line -->
-    <text x="56" y="274" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#A1A1A6">
-      <tspan fill="#2997FF" font-weight="600">Full-Stack</tspan>
-      <tspan fill="#636366" dx="10">·</tspan>
-      <tspan dx="10">Frontend &amp; Mobile</tspan>
-      <tspan fill="#636366" dx="10">·</tspan>
-      <tspan dx="10">Backend &amp; Datos</tspan>
-    </text>
+    <text x="64" y="294" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif" font-size="13" font-weight="500" fill="#A1A1A6">Estudiante · Bolivia</text>
   </g>
 
-  <!-- Crisp Apple dark hairline outer border -->
-  <rect x="1" y="1" width="898" height="318" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Whisper-thin tonal edge -->
+  <rect x="0.5" y="0.5" width="899" height="339" rx="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
 </svg>
