@@ -7,7 +7,7 @@
 
   <!-- Instrument header -->
   <text x="28" y="27" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#52525B">ACTIVIDAD / 52 SEMANAS</text>
-  <text x="832" y="27" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">ACTUALIZADO 14 DIC 2026</text>
+  <text x="832" y="27" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">ACTUALIZADO 16 DIC 2026</text>
 
   <line x1="28" y1="40" x2="832" y2="40" stroke="#EAEAEF" stroke-width="1"/>
 
