@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" width="860" height="310" role="img" aria-labelledby="metrics-title metrics-desc">
   <title id="metrics-title">Telemetría de GitHub — @menchaca-andres</title>
-  <desc id="metrics-desc">Commits últimos 12 meses: 1275, Pull Requests: 53, Tasa de merge: 98%, Repositorios: 34, Semanas activas: 25 de 52.</desc>
+  <desc id="metrics-desc">Commits últimos 12 meses: 1289, Pull Requests: 59, Tasa de merge: 98%, Repositorios: 34, Semanas activas: 25 de 52.</desc>
 
   <!-- Crisp hardware instrument frame -->
   <rect x="0.5" y="0.5" width="859" height="309" rx="12" fill="#FBFBFD" stroke="#E5E5EA" stroke-width="1"/>
 
   <!-- Instrument header -->
   <text x="28" y="27" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#52525B">ACTIVIDAD / 52 SEMANAS</text>
-  <text x="832" y="27" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">ACTUALIZADO 16 DIC 2026</text>
+  <text x="832" y="27" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">ACTUALIZADO 17 DIC 2026</text>
 
   <line x1="28" y1="40" x2="832" y2="40" stroke="#EAEAEF" stroke-width="1"/>
 
@@ -77,7 +77,7 @@
     <rect x="735.1" y="97.7" width="7.5" height="50.3" rx="2" fill="#18181B" fill-opacity="0.66"/>
     <rect x="749.8" y="86.7" width="7.5" height="61.3" rx="2" fill="#18181B" fill-opacity="0.75"/>
     <rect x="764.5" y="98.9" width="7.5" height="49.1" rx="2" fill="#18181B" fill-opacity="0.65"/>
-    <rect x="779.3" y="115.5" width="7.5" height="32.5" rx="2" fill="#18181B" fill-opacity="0.53"/>
+    <rect x="779.3" y="103.2" width="7.5" height="44.8" rx="2" fill="#18181B" fill-opacity="0.62"/>
   </g>
 
   <!-- Month baseline labels -->
@@ -103,15 +103,15 @@
 
   <!-- Row 1 Left: Commits & PRs -->
   <text x="28" y="198" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">COMMITS (12M)</text>
-  <text x="28" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#111113">1.275</text>
+  <text x="28" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#111113">1.289</text>
 
   <text x="234" y="198" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">PULL REQUESTS</text>
-  <text x="234" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#111113">53</text>
+  <text x="234" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#111113">59</text>
 
   <!-- Row 2 Left: PR Merge Rate & Repos / Active Weeks -->
   <text x="28" y="254" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">TASA DE MERGE</text>
   <text x="28" y="278" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="-0.6" fill="#111113">98%</text>
-  <text x="86" y="278" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#71717A">52/53</text>
+  <text x="86" y="278" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#71717A">58/59</text>
   <rect x="28" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="39" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="50" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="61" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="72" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="83" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="94" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="105" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="116" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="127" y="286" width="7" height="4" rx="1.2" fill="#18181B"/>
 
   <text x="234" y="254" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">REPOSITORIOS</text>
@@ -124,8 +124,8 @@
   
     <text x="462" y="216" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#111113">TypeScript</text>
     <rect x="564" y="209.5" width="204" height="5" rx="2.5" fill="#ECECF0"/>
-    <rect x="564" y="209.5" width="149.9" height="5" rx="2.5" fill="#18181B" fill-opacity="0.95"/>
-    <text x="832" y="216" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#52525B">73.5%</text>
+    <rect x="564" y="209.5" width="149.8" height="5" rx="2.5" fill="#18181B" fill-opacity="0.95"/>
+    <text x="832" y="216" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#52525B">73.4%</text>
     <text x="462" y="239" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#111113">HTML</text>
     <rect x="564" y="232.5" width="204" height="5" rx="2.5" fill="#ECECF0"/>
     <rect x="564" y="232.5" width="14.0" height="5" rx="2.5" fill="#18181B" fill-opacity="0.62"/>
@@ -136,6 +136,6 @@
     <text x="832" y="262" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#52525B">4.8%</text>
     <text x="462" y="285" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#111113">SCSS</text>
     <rect x="564" y="278.5" width="204" height="5" rx="2.5" fill="#ECECF0"/>
-    <rect x="564" y="278.5" width="9.3" height="5" rx="2.5" fill="#18181B" fill-opacity="0.28"/>
-    <text x="832" y="285" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#52525B">4.5%</text>
+    <rect x="564" y="278.5" width="9.5" height="5" rx="2.5" fill="#18181B" fill-opacity="0.28"/>
+    <text x="832" y="285" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#52525B">4.6%</text>
 </svg>
