@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" width="860" height="310" role="img" aria-labelledby="metrics-title metrics-desc">
   <title id="metrics-title">Telemetría de GitHub — @menchaca-andres</title>
-  <desc id="metrics-desc">Commits últimos 12 meses: 1296, Pull Requests: 62, Tasa de merge: 98%, Repositorios: 34, Semanas activas: 25 de 52.</desc>
+  <desc id="metrics-desc">Commits últimos 12 meses: 1298, Pull Requests: 63, Tasa de merge: 98%, Repositorios: 34, Semanas activas: 25 de 52.</desc>
 
   <!-- Crisp hardware instrument frame -->
   <rect x="0.5" y="0.5" width="859" height="309" rx="12" fill="#FBFBFD" stroke="#E5E5EA" stroke-width="1"/>
 
   <!-- Instrument header -->
   <text x="28" y="27" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#52525B">ACTIVIDAD / 52 SEMANAS</text>
-  <text x="832" y="27" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">ACTUALIZADO 19 DIC 2026</text>
+  <text x="832" y="27" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">ACTUALIZADO 20 DIC 2026</text>
 
   <line x1="28" y1="40" x2="832" y2="40" stroke="#EAEAEF" stroke-width="1"/>
 
@@ -22,7 +22,7 @@
   <text x="832" y="151" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#71717A">0</text>
 
   <!-- Peak annotation -->
-  <text x="355.8" y="57" text-anchor="middle" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#0071E3">MAX 137/SEM</text>
+  <text x="341.1" y="57" text-anchor="middle" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#0071E3">MAX 137/SEM</text>
 
   <!-- 52-week precision bars -->
   <g>
@@ -36,21 +36,21 @@
     <rect x="131.1" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="145.8" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="160.6" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
-    <rect x="175.3" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
-    <rect x="190.0" y="144.0" width="7.5" height="4.0" rx="2" fill="#18181B" fill-opacity="0.29"/>
+    <rect x="175.3" y="144.0" width="7.5" height="4.0" rx="2" fill="#18181B" fill-opacity="0.29"/>
+    <rect x="190.0" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="204.8" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="219.5" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="234.2" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="249.0" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
-    <rect x="263.7" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
-    <rect x="278.4" y="134.5" width="7.5" height="13.5" rx="2" fill="#18181B" fill-opacity="0.38"/>
-    <rect x="293.2" y="110.0" width="7.5" height="38.0" rx="2" fill="#18181B" fill-opacity="0.57"/>
-    <rect x="307.9" y="117.3" width="7.5" height="30.7" rx="2" fill="#18181B" fill-opacity="0.51"/>
-    <rect x="322.6" y="84.2" width="7.5" height="63.8" rx="2" fill="#18181B" fill-opacity="0.77"/>
-    <rect x="337.3" y="134.5" width="7.5" height="13.5" rx="2" fill="#18181B" fill-opacity="0.38"/>
-    <rect x="352.1" y="64.0" width="7.5" height="84.0" rx="2" fill="#0071E3" fill-opacity="1"/>
-    <rect x="366.8" y="144.0" width="7.5" height="4.0" rx="2" fill="#18181B" fill-opacity="0.28"/>
-    <rect x="381.5" y="142.5" width="7.5" height="5.5" rx="2" fill="#18181B" fill-opacity="0.32"/>
+    <rect x="263.7" y="134.5" width="7.5" height="13.5" rx="2" fill="#18181B" fill-opacity="0.38"/>
+    <rect x="278.4" y="110.0" width="7.5" height="38.0" rx="2" fill="#18181B" fill-opacity="0.57"/>
+    <rect x="293.2" y="117.3" width="7.5" height="30.7" rx="2" fill="#18181B" fill-opacity="0.51"/>
+    <rect x="307.9" y="84.2" width="7.5" height="63.8" rx="2" fill="#18181B" fill-opacity="0.77"/>
+    <rect x="322.6" y="134.5" width="7.5" height="13.5" rx="2" fill="#18181B" fill-opacity="0.38"/>
+    <rect x="337.3" y="64.0" width="7.5" height="84.0" rx="2" fill="#0071E3" fill-opacity="1"/>
+    <rect x="352.1" y="144.0" width="7.5" height="4.0" rx="2" fill="#18181B" fill-opacity="0.28"/>
+    <rect x="366.8" y="142.5" width="7.5" height="5.5" rx="2" fill="#18181B" fill-opacity="0.32"/>
+    <rect x="381.5" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="396.3" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="411.0" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="425.7" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
@@ -60,40 +60,40 @@
     <rect x="484.7" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="499.4" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
     <rect x="514.1" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
-    <rect x="528.8" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
-    <rect x="543.6" y="144.0" width="7.5" height="4.0" rx="2" fill="#18181B" fill-opacity="0.30"/>
-    <rect x="558.3" y="137.6" width="7.5" height="10.4" rx="2" fill="#18181B" fill-opacity="0.36"/>
-    <rect x="573.0" y="113.7" width="7.5" height="34.3" rx="2" fill="#18181B" fill-opacity="0.54"/>
-    <rect x="587.8" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
-    <rect x="602.5" y="141.3" width="7.5" height="6.7" rx="2" fill="#18181B" fill-opacity="0.33"/>
-    <rect x="617.2" y="120.4" width="7.5" height="27.6" rx="2" fill="#18181B" fill-opacity="0.49"/>
-    <rect x="632.0" y="71.4" width="7.5" height="76.6" rx="2" fill="#18181B" fill-opacity="0.86"/>
-    <rect x="646.7" y="114.3" width="7.5" height="33.7" rx="2" fill="#18181B" fill-opacity="0.54"/>
-    <rect x="661.4" y="135.7" width="7.5" height="12.3" rx="2" fill="#18181B" fill-opacity="0.37"/>
-    <rect x="676.2" y="136.4" width="7.5" height="11.6" rx="2" fill="#18181B" fill-opacity="0.37"/>
-    <rect x="690.9" y="87.3" width="7.5" height="60.7" rx="2" fill="#18181B" fill-opacity="0.74"/>
-    <rect x="705.6" y="99.6" width="7.5" height="48.4" rx="2" fill="#18181B" fill-opacity="0.65"/>
-    <rect x="720.3" y="88.5" width="7.5" height="59.5" rx="2" fill="#18181B" fill-opacity="0.73"/>
-    <rect x="735.1" y="97.7" width="7.5" height="50.3" rx="2" fill="#18181B" fill-opacity="0.66"/>
-    <rect x="749.8" y="86.7" width="7.5" height="61.3" rx="2" fill="#18181B" fill-opacity="0.75"/>
-    <rect x="764.5" y="98.9" width="7.5" height="49.1" rx="2" fill="#18181B" fill-opacity="0.65"/>
-    <rect x="779.3" y="97.1" width="7.5" height="50.9" rx="2" fill="#18181B" fill-opacity="0.67"/>
+    <rect x="528.8" y="144.0" width="7.5" height="4.0" rx="2" fill="#18181B" fill-opacity="0.30"/>
+    <rect x="543.6" y="137.6" width="7.5" height="10.4" rx="2" fill="#18181B" fill-opacity="0.36"/>
+    <rect x="558.3" y="113.7" width="7.5" height="34.3" rx="2" fill="#18181B" fill-opacity="0.54"/>
+    <rect x="573.0" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
+    <rect x="587.8" y="141.3" width="7.5" height="6.7" rx="2" fill="#18181B" fill-opacity="0.33"/>
+    <rect x="602.5" y="120.4" width="7.5" height="27.6" rx="2" fill="#18181B" fill-opacity="0.49"/>
+    <rect x="617.2" y="71.4" width="7.5" height="76.6" rx="2" fill="#18181B" fill-opacity="0.86"/>
+    <rect x="632.0" y="114.3" width="7.5" height="33.7" rx="2" fill="#18181B" fill-opacity="0.54"/>
+    <rect x="646.7" y="135.7" width="7.5" height="12.3" rx="2" fill="#18181B" fill-opacity="0.37"/>
+    <rect x="661.4" y="136.4" width="7.5" height="11.6" rx="2" fill="#18181B" fill-opacity="0.37"/>
+    <rect x="676.2" y="87.3" width="7.5" height="60.7" rx="2" fill="#18181B" fill-opacity="0.74"/>
+    <rect x="690.9" y="99.6" width="7.5" height="48.4" rx="2" fill="#18181B" fill-opacity="0.65"/>
+    <rect x="705.6" y="88.5" width="7.5" height="59.5" rx="2" fill="#18181B" fill-opacity="0.73"/>
+    <rect x="720.3" y="97.7" width="7.5" height="50.3" rx="2" fill="#18181B" fill-opacity="0.66"/>
+    <rect x="735.1" y="86.7" width="7.5" height="61.3" rx="2" fill="#18181B" fill-opacity="0.75"/>
+    <rect x="749.8" y="98.9" width="7.5" height="49.1" rx="2" fill="#18181B" fill-opacity="0.65"/>
+    <rect x="764.5" y="95.3" width="7.5" height="52.7" rx="2" fill="#18181B" fill-opacity="0.68"/>
+    <rect x="779.3" y="146.0" width="7.5" height="2" rx="1" fill="#DCDCE2"/>
   </g>
 
   <!-- Month baseline labels -->
   <g>
     <text x="28.0" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">DIC</text>
-    <text x="116.4" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">FEB</text>
-    <text x="175.3" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">MAR</text>
-    <text x="249.0" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">ABR</text>
-    <text x="307.9" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">MAY</text>
-    <text x="381.5" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">JUN</text>
-    <text x="440.5" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">JUL</text>
-    <text x="499.4" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">AGO</text>
-    <text x="573.0" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">SEP</text>
-    <text x="632.0" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">OCT</text>
-    <text x="690.9" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">NOV</text>
-    <text x="764.5" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">DIC</text>
+    <text x="101.7" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">FEB</text>
+    <text x="160.6" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">MAR</text>
+    <text x="234.2" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">ABR</text>
+    <text x="293.2" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">MAY</text>
+    <text x="366.8" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">JUN</text>
+    <text x="425.7" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">JUL</text>
+    <text x="484.7" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">AGO</text>
+    <text x="558.3" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">SEP</text>
+    <text x="617.2" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">OCT</text>
+    <text x="676.2" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">NOV</text>
+    <text x="749.8" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">DIC</text>
   </g>
 
   <line x1="28" y1="178" x2="832" y2="178" stroke="#EAEAEF" stroke-width="1"/>
@@ -103,15 +103,15 @@
 
   <!-- Row 1 Left: Commits & PRs -->
   <text x="28" y="198" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">COMMITS (12M)</text>
-  <text x="28" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#111113">1.296</text>
+  <text x="28" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#111113">1.298</text>
 
   <text x="234" y="198" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">PULL REQUESTS</text>
-  <text x="234" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#111113">62</text>
+  <text x="234" y="226" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#111113">63</text>
 
   <!-- Row 2 Left: PR Merge Rate & Repos / Active Weeks -->
   <text x="28" y="254" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">TASA DE MERGE</text>
   <text x="28" y="278" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="-0.6" fill="#111113">98%</text>
-  <text x="86" y="278" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#71717A">61/62</text>
+  <text x="86" y="278" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#71717A">62/63</text>
   <rect x="28" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="39" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="50" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="61" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="72" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="83" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="94" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="105" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="116" y="286" width="7" height="4" rx="1.2" fill="#18181B"/><rect x="127" y="286" width="7" height="4" rx="1.2" fill="#18181B"/>
 
   <text x="234" y="254" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#71717A">REPOSITORIOS</text>
@@ -124,7 +124,7 @@
   
     <text x="462" y="216" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#111113">TypeScript</text>
     <rect x="564" y="209.5" width="204" height="5" rx="2.5" fill="#ECECF0"/>
-    <rect x="564" y="209.5" width="149.7" height="5" rx="2.5" fill="#18181B" fill-opacity="0.95"/>
+    <rect x="564" y="209.5" width="149.8" height="5" rx="2.5" fill="#18181B" fill-opacity="0.95"/>
     <text x="832" y="216" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#52525B">73.4%</text>
     <text x="462" y="239" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#111113">HTML</text>
     <rect x="564" y="232.5" width="204" height="5" rx="2.5" fill="#ECECF0"/>
